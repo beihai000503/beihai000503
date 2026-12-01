@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="钟灵软件设计局文件">
+  <title>钟灵软件设计局文件</title>
+  <text x="450" y="96" text-anchor="middle"
+        font-family="'Source Han Serif SC','Noto Serif CJK SC','Songti SC',SimSun,STSong,serif"
+        font-size="66" font-weight="700" letter-spacing="10" fill="#d1242f">钟灵软件设计局文件</text>
+  <text x="450" y="152" text-anchor="middle"
+        font-family="'Source Han Serif SC','Noto Serif CJK SC','Songti SC',SimSun,STSong,serif"
+        font-size="21" letter-spacing="2" fill="#8b949e">钟软设发〔115〕3号</text>
+  <line x1="60" y1="190" x2="840" y2="190" stroke="#d1242f" stroke-width="3"/>
+</svg>
