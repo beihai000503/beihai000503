@@ -29,7 +29,7 @@
 - **starship-explained** — 星舰科普单页：一句话讲清星舰是什么、怎么飞、怎么飞回来。
 - **schrodinger-tokens** — 薛定谔的Tokens，纯本地的 token 计数。
 - **better-bootlog** — KernelSU 开机日志看板（见上）。
-- 还有一批从旧号迁过来的：`fire-dragon-tier`、`xiaomi-price-tier`、`digital3.WinUI3`、`Pixel-Pilot-WinUI3`、`RelativeGenderCalc`、`FluentGems`、`pcl-custom-homepage`、`devhub`、`chinese-independent-developer` —— 见下面的 Repositories。
+- 还有一些个人小项目：`fire-dragon-tier`、`digital3.WinUI3`、`Pixel-Pilot-WinUI3`、`RelativeGenderCalc`、`FluentGems`、`pcl-custom-homepage`、`devhub` —— 见下面的 Repositories。
 
 ### 出处
 
