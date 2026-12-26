@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-light.svg">
-    <img src="./assets/masthead.svg" alt="钟灵软件设计局 · 钟灵航空工业与软件集团 · 民国 115 年" width="820">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-light.svg?v=2">
+    <img src="./assets/masthead.svg?v=2" alt="钟灵软件设计局 · 钟灵航空工业与软件集团 · 民国 115 年" width="820">
   </picture>
 </div>
 
