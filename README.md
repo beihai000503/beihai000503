@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./assets/masthead.svg" alt="钟灵软件设计局文件" width="820">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-light.svg">
+    <img src="./assets/masthead.svg" alt="钟灵软件设计局 · 钟灵航空工业与软件集团 · 民国 115 年" width="820">
+  </picture>
 </div>
 
 <p align="center"><b>钟灵</b>　·　钟灵软件设计局　·　钟灵国际航空公司</p>
