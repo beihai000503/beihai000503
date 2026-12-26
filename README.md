@@ -10,7 +10,7 @@
 
 ### 关于这个号
 
-这里没有雷静佳本人。
+这里没有她本人。
 
 这是一个用她名字开的玩笑——名字已经改成「钟灵（PARODY）」，她本人不知情，也没有同意过。她是她，跟这个号没有一点关系。
 
@@ -22,7 +22,6 @@
 
 **[更好的开机日志](https://github.com/beihai000503/better-bootlog)** — 一个 KernelSU 模块，把「这次开机到底花了多久、卡在哪一步、什么时候解锁的」做成一眼能看懂的看板。支持 Android 13–17。
 
-**[钟灵 Concorde 个人主页](https://github.com/beihai000503/zhongling-site)** — 个人主页，加一份「钟灵毓秀级 · 静佳号」的天地穿梭机设计书；移动端按 Material 3 重排过。
 
 ### 项目
 
@@ -34,8 +33,8 @@
 
 ### 出处
 
-个人主页 <https://zhonglingairline.traesite.cn/>
+个人主页 <https://beihai000503.github.io/zhongling-site/>
 
 ---
 
-<p align="center"><sub>鐘靈軟體設計局　·　民國115年</sub></p>
+<p align="center"><sub>鐘靈軟體設計局　·　中华民國115年</sub></p>
