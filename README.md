@@ -5,7 +5,6 @@
   </picture>
 </div>
 
-<p align="center"><b>钟灵</b>　·　钟灵软件设计局　·　钟灵国际航空公司</p>
 
 <p align="center"><i>话不多，括号里的话比较多。</i></p>
 
