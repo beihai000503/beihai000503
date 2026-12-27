@@ -17,6 +17,13 @@
 
 真要找她，请当面去找。这里只有我。
 
+### 钟灵是什么
+
+**钟灵软件设计局**，全称「**钟灵航空工业与软件集团**」，平时也叫**钟灵软件**、**钟软**、**钟灵航空**——这几个名字指的是同一处：一个用航空主题命名的个人项目集合，做安卓端工具、航空科普和一些桌面小玩意。
+
+- 主页在 <https://beihai000503.github.io/zhongling-site/>（钟灵软件设计局 · 钟灵Concorde）
+- 名下的项目都在下面的 Repositories 里，介绍在 [dsh-go-marvis](https://github.com/beihai000503/dsh-go-marvis) 与 [更好的开机日志](https://github.com/beihai000503/better-bootlog)
+
 ### 最近在做的
 
 **[dsh-go-marvis](https://github.com/beihai000503/dsh-go-marvis)** — 把腾讯「鱼」（Marvis）接进 DeepSeek Harness 的安卓端插件，外加一个只负责拿凭证的登录 App。装上去，手机里就多一个供应商，不用开电脑当代理。站点在 <https://beihai000503.github.io/dsh-go-marvis/>，每次打开都会去 GitHub 取一次最新的一版。
