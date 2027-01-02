@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-zhongling-light.svg">
-    <img src="docs/logo-zhongling.svg" alt="钟灵航空工业与软件集团 · 钟灵软件设计局" width="820">
-  </picture>
-</p>
+
 
 <div align="center">
   <picture>
